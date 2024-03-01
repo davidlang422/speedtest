@@ -79,7 +79,7 @@ class SendSpeedtestThresholdNotification
 
         return [
             'name' => 'Download',
-            'threshold' => $thresholdSettings->absolute_download,
+            'threshold' => $thresholdSettings->absolute_download.' Mbps',
             'value' => Number::toBitRate(bits: $event->result->download_bits, precision: 2),
         ];
     }
@@ -95,7 +95,7 @@ class SendSpeedtestThresholdNotification
 
         return [
             'name' => 'Upload',
-            'threshold' => $thresholdSettings->absolute_upload,
+            'threshold' => $thresholdSettings->absolute_upload.' Mbps',
             'value' => Number::toBitRate(bits: $event->result->upload_bits, precision: 2),
         ];
     }
@@ -111,8 +111,8 @@ class SendSpeedtestThresholdNotification
 
         return [
             'name' => 'Ping',
-            'threshold' => $thresholdSettings->absolute_ping,
-            'value' => round($event->result->ping, 2),
+            'threshold' => $thresholdSettings->absolute_ping.' ms',
+            'value' => round($event->result->ping, 2).' ms',
         ];
     }
 }
