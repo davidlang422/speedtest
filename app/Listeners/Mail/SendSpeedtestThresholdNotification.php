@@ -76,7 +76,7 @@ class SendSpeedtestThresholdNotification
     }
 
     /**
-     * Build webhook notification if absolute upload threshold is breached.
+     * Build mail notification if absolute upload threshold is breached.
      */
     protected function absoluteUploadThreshold(SpeedtestCompleted $event, ThresholdSettings $thresholdSettings): array
     {
@@ -92,7 +92,7 @@ class SendSpeedtestThresholdNotification
     }
 
     /**
-     * Build webhook notification if absolute ping threshold is breached.
+     * Build mail notification if absolute ping threshold is breached.
      */
     protected function absolutePingThreshold(SpeedtestCompleted $event, ThresholdSettings $thresholdSettings): array
     {
